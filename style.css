@@ -420,3 +420,7 @@ h1, h2, h3 {
 
 h1 .kicker { font-family: 'Karla', sans-serif; font-style: normal; font-weight: 600; margin-bottom: 10px; }
 .contact-page { padding-top: 44px; }
+
+.calendar-sample { margin:28px 0 8px; text-align:center; }
+.calendar-sample img { width:280px; max-width:70%; height:auto; box-shadow:0 4px 18px rgba(28,36,56,.22); }
+.calendar-sample figcaption { margin-top:8px; }
