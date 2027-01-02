@@ -426,3 +426,7 @@ h1 .kicker { font-family: 'Karla', sans-serif; font-style: normal; font-weight: 
 .calendar-sample { margin:28px 0 8px; text-align:center; }
 .calendar-sample img { width:280px; max-width:70%; height:auto; box-shadow:0 4px 18px rgba(28,36,56,.22); }
 .calendar-sample figcaption { margin-top:8px; }
+
+.stories-intro { margin-top:28px; }
+.stories-intro h2 { margin-bottom:6px; }
+.stories-intro p { margin:0 0 14px; color:var(--text-muted, var(--text)); }
